@@ -91,4 +91,4 @@ npm run start:dev
 📃 Licença
 Este projeto está sob a licença MIT.
 
-Feito com ❤️ por sua Júnior Dering!
+Feito com ❤️ por Júnior Dering!
