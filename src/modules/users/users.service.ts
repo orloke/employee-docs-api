@@ -29,7 +29,6 @@ export class UsersService implements IUsersService {
     const response = await this.usersRepository.findOne({
       where: { ...filters },
     });
-    console.log('🚀 ~ UsersService ~ findOne ~ response:', filters);
     return response;
   }
 

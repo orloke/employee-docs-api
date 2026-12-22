@@ -7,7 +7,6 @@ export class AuthController {
   constructor(private readonly authService: IAuthService) {}
   @Post('login')
   async login(@Body() login: AuthDto) {
-    console.log("🚀 ~ AuthController ~ login ~ login:", login)
     const user = await this.authService.validateUser(
       login.email,
       login.password,
